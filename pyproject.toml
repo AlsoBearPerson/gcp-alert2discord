@@ -1,0 +1,27 @@
+[project]
+name = "gcp-alert2discord"
+version = "0.1.0"
+description = "Small opinionated boilerplate project to glue GCP Monitoring alerts into discord webhook messages"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "BearPerson", email = "42609521+AlsoBearPerson@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "gunicorn>=27.0.1",
+    "httpx>=0.29.0",
+    "starlette>=1.10.0",
+]
+
+[project.scripts]
+gcp-alert2discord = "gcp_alert2discord:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "autopep8>=2.3.2",
+]
