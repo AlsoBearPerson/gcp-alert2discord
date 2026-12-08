@@ -1,4 +1,4 @@
-from .models import discord, gcm_alert
+lazy from .models import discord, gcm_alert
 
 SEVERITY_PLACEHOLDER = 'no severity'
 

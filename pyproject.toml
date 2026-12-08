@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-gcp-alert2discord = "gcp_alert2discord:main"
+gcp-alert2discord = "gcp_alert2discord.server:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
